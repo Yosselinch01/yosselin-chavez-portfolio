@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surtimat - Gestión PRO</title>
+    <style>
+        /* =========================================
+           VARIABLES DE COLOR Y FUENTES
+        ========================================= */
+        :root {
+            --c-fondo: #FDFBF7;
+            --c-vinotinto: #7A1020;
+            --c-dorado: #D4AF37;
+            --c-exito: #2ECC71;
+            --c-alerta: #E74C3C;
+            --c-texto: #333333;
+            --glass-bg: rgba(255, 255, 255, 0.45);
+            --glass-border: rgba(255, 255, 255, 0.8);
+            --glass-shadow: 0 8px 32px 0 rgba(122, 16, 32, 0.15);
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-image: url('logo.png'); /* Tu logo de fondo */
+            background-size: cover;
+            background-position: center;
+            background-color: var(--c-fondo);
+            overflow: hidden;
+        }
+
+        /* =========================================
+           EFECTO CRISTAL (CONTENEDOR PRINCIPAL)
+        ========================================= */
+        .app-container {
+            width: 95%;
+            max-width: 1200px;
+            height: 90vh;
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            box-shadow: var(--glass-shadow);
+            display: flex;
+            flex-direction: column;
+            padding: 25px;
+            box-sizing: border-box;
+        }
+
+        /* =========================================
+           HEADER (Cabecera)
+        ========================================= */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 15px;
+            border-bottom: 2px solid rgba(212, 175, 55, 0.5);
+            margin-bottom: 15px;
+        }
+
+        .header-logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--c-vinotinto);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .tasa-bcv {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--c-dorado);
+            background: rgba(255, 255, 255, 0.6);
+            padding: 8px 15px;
+            border-radius: 15px;
+            border: 1px solid var(--c-dorado);
+        }
+
+        /* =========================================
+           PANEL SUPERIOR (Buscador y Acciones)
+        ========================================= */
+        .top-panel {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.3);
+            padding: 15px;
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+            margin-bottom: 15px;
+        }
+
+        .input-glass {
+            background: rgba(255, 255, 255, 0.7);
+            border: 1px solid var(--c-dorado);
+            border-radius: 15px;
+            padding: 12px 15px;
+            font-size: 16px;
+            color: var(--c-texto);
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .input-glass:focus {
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+
+        .search-box { flex-grow: 1; }
+        .qty-box { width: 60px; text-align: center; }
+
+        .btn-icon {
+            background: rgba(255, 255, 255, 0.6);
+            border: 1px solid var(--glass-border);
+            border-radius: 15px;
+            padding: 10px 15px;
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-icon:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        /* =========================================
+           TABLA CENTRAL (Carrito)
+        ========================================= */
+        .table-container {
+            flex-grow: 1;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            border: 1px solid var(--glass-border);
+            overflow-y: auto;
+            margin-bottom: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: rgba(122, 16, 32, 0.1);
+            color: var(--c-vinotinto);
+            padding: 15px;
+            text-align: left;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(10px);
+        }
+
+        td {
+            padding: 15px;
+            border-bottom: 1px solid rgba(255,255,255,0.5);
+            color: var(--c-texto);
+        }
+
+        tr:hover { background: rgba(255, 255, 255, 0.5); }
+
+        /* =========================================
+           PANEL INFERIOR (Totales y Cobro)
+        ========================================= */
+        .bottom-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.4);
+            padding: 20px;
+            border-radius: 20px;
+            border: 1px solid var(--c-vinotinto);
+        }
+
+        .totales {
+            font-size: 28px;
+            font-weight: bold;
+            color: var(--c-vinotinto);
+        }
+
+        .bottom-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-main {
+            background: var(--c-vinotinto);
+            color: white;
+            border: none;
+            border-radius: 20px;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(122, 16, 32, 0.3);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-main:hover {
+            background: #5A0B17;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(122, 16, 32, 0.5);
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- HEADER -->
+        <div class="header">
+            <div class="header-logo">
+                🛒 Surtimat 2030, C.A.
+            </div>
+            <div class="tasa-bcv">Tasa BCV: 36.50 Bs</div>
+            <button class="btn-icon" style="color: var(--c-vinotinto);" title="Menú de Opciones">⚙️</button>
+        </div>
+
+        <!-- PANEL DE BÚSQUEDA -->
+        <div class="top-panel">
+            <select class="input-glass" style="width: 150px;">
+                <option>Código</option>
+                <option>Descripción</option>
+            </select>
+            
+            <input type="text" class="input-glass search-box" placeholder="Buscar producto aquí...">
+            
+            <input type="number" class="input-glass qty-box" value="1" min="1">
+            
+            <button class="btn-icon" style="color: var(--c-exito); border-color: var(--c-exito);" title="Añadir al Carrito">➕</button>
+            <button class="btn-icon" style="color: var(--c-alerta); border-color: var(--c-alerta);" title="Quitar Producto">❌</button>
+            <button class="btn-icon" style="color: var(--c-dorado); border-color: var(--c-dorado);" title="Modificar Cantidad">✏️</button>
+        </div>
+
+        <!-- TABLA DE PRODUCTOS -->
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>CÓDIGO</th>
+                        <th>DESCRIPCIÓN</th>
+                        <th style="text-align: center;">CANT.</th>
+                        <th>PRECIO UNIT $</th>
+                        <th>SUBTOTAL Bs</th>
+                    </tr>
+                </thead>
+                <tbody id="carrito-body">
+                    <!-- Ejemplo de cómo se verán los productos -->
+                    <tr>
+                        <td>1001</td>
+                        <td>Salsa de Ajo 1L</td>
+                        <td style="text-align: center;">2</td>
+                        <td>$4.50</td>
+                        <td>328.50 Bs</td>
+                    </tr>
+                    <tr>
+                        <td>1005</td>
+                        <td>Pan Perro Caliente x20</td>
+                        <td style="text-align: center;">1</td>
+                        <td>$3.00</td>
+                        <td>109.50 Bs</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- PANEL INFERIOR -->
+        <div class="bottom-panel">
+            <div class="totales">
+                Total: $12.00 &nbsp;|&nbsp; 438.00 Bs
+            </div>
+            <div class="bottom-actions">
+                <button class="btn-icon" style="color: var(--c-alerta); border-color: var(--c-alerta);" title="Cancelar Venta">🗑️</button>
+                <button class="btn-icon" style="color: var(--c-dorado); border-color: var(--c-dorado);" title="Aplicar Descuento">🎁</button>
+                <button class="btn-main">💳 COBRAR</button>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+﻿caso,cliente,tipo,canal,estado,prioridad,dias_abierto
+CAS-0001,Cliente demo 001,Renovación,Web,En gestión,Media,10
+CAS-0002,Cliente demo 002,Solicitud comercial,Email,En gestión,Media,10
+CAS-0003,Cliente demo 003,Renovación,Web,Nuevo,Alta,2
+CAS-0004,Cliente demo 004,Renovación,Web,Nuevo,Baja,1
+CAS-0005,Cliente demo 005,Incidencia de facturación,Web,Resuelto,Media,0
+CAS-0006,Cliente demo 006,Solicitud comercial,Web,En gestión,Media,8
+CAS-0007,Cliente demo 007,Consulta de póliza,Web,Resuelto,Media,0
+CAS-0008,Cliente demo 008,Incidencia de facturación,Web,Resuelto,Media,0
+CAS-0009,Cliente demo 009,Cambio de datos,Teléfono,Pendiente,Baja,1
+CAS-0010,Cliente demo 010,Consulta de póliza,Email,Nuevo,Baja,7
+CAS-0011,Cliente demo 011,Incidencia de facturación,Teléfono,Pendiente,Baja,4
+CAS-0012,Cliente demo 012,Incidencia de facturación,Teléfono,Resuelto,Media,0
+CAS-0013,Cliente demo 013,Renovación,Web,Resuelto,Media,0
+CAS-0014,Cliente demo 014,Incidencia de facturación,Teléfono,Resuelto,Baja,0
+CAS-0015,Cliente demo 015,Incidencia de facturación,Web,Resuelto,Baja,0
+CAS-0016,Cliente demo 016,Incidencia de facturación,Web,Nuevo,Media,5
+CAS-0017,Cliente demo 017,Solicitud comercial,Teléfono,Resuelto,Baja,0
+CAS-0018,Cliente demo 018,Cambio de datos,Email,Nuevo,Media,5
+CAS-0019,Cliente demo 019,Solicitud comercial,Teléfono,Resuelto,Media,0
+CAS-0020,Cliente demo 020,Cambio de datos,Web,Nuevo,Baja,2
+CAS-0021,Cliente demo 021,Solicitud comercial,Web,Nuevo,Baja,8
+CAS-0022,Cliente demo 022,Renovación,Email,Resuelto,Alta,0
+CAS-0023,Cliente demo 023,Solicitud comercial,Web,Pendiente,Baja,8
+CAS-0024,Cliente demo 024,Incidencia de facturación,Teléfono,Resuelto,Baja,0
+CAS-0025,Cliente demo 025,Incidencia de facturación,Email,En gestión,Baja,3
+CAS-0026,Cliente demo 026,Cambio de datos,Teléfono,En gestión,Alta,3
+CAS-0027,Cliente demo 027,Solicitud comercial,Email,Resuelto,Baja,0
+CAS-0028,Cliente demo 028,Incidencia de facturación,Email,En gestión,Alta,11
+CAS-0029,Cliente demo 029,Consulta de póliza,Email,Nuevo,Alta,5
+CAS-0030,Cliente demo 030,Cambio de datos,Web,Nuevo,Baja,8
+CAS-0031,Cliente demo 031,Renovación,Web,En gestión,Media,10
+CAS-0032,Cliente demo 032,Consulta de póliza,Teléfono,Pendiente,Alta,9
+CAS-0033,Cliente demo 033,Consulta de póliza,Web,En gestión,Alta,12
+CAS-0034,Cliente demo 034,Consulta de póliza,Teléfono,Nuevo,Alta,5
+CAS-0035,Cliente demo 035,Solicitud comercial,Email,Nuevo,Alta,10
+CAS-0036,Cliente demo 036,Solicitud comercial,Teléfono,Resuelto,Baja,0
+CAS-0037,Cliente demo 037,Incidencia de facturación,Web,Pendiente,Baja,2
+CAS-0038,Cliente demo 038,Incidencia de facturación,Web,Pendiente,Alta,2
+CAS-0039,Cliente demo 039,Incidencia de facturación,Email,En gestión,Baja,8
+CAS-0040,Cliente demo 040,Consulta de póliza,Web,Pendiente,Alta,8
+CAS-0041,Cliente demo 041,Renovación,Teléfono,Resuelto,Media,0
+CAS-0042,Cliente demo 042,Solicitud comercial,Teléfono,Resuelto,Media,0
+CAS-0043,Cliente demo 043,Renovación,Web,Resuelto,Alta,0
+CAS-0044,Cliente demo 044,Incidencia de facturación,Email,Resuelto,Alta,0
+CAS-0045,Cliente demo 045,Solicitud comercial,Teléfono,Pendiente,Baja,8
+CAS-0046,Cliente demo 046,Incidencia de facturación,Web,Resuelto,Baja,0
+CAS-0047,Cliente demo 047,Consulta de póliza,Web,Resuelto,Alta,0
+CAS-0048,Cliente demo 048,Incidencia de facturación,Teléfono,Resuelto,Media,0
+CAS-0049,Cliente demo 049,Renovación,Teléfono,Pendiente,Baja,2
+CAS-0050,Cliente demo 050,Solicitud comercial,Web,Resuelto,Media,0
+CAS-0051,Cliente demo 051,Incidencia de facturación,Web,Pendiente,Media,7
+CAS-0052,Cliente demo 052,Cambio de datos,Web,Resuelto,Baja,0
+CAS-0053,Cliente demo 053,Consulta de póliza,Web,Nuevo,Media,7
+CAS-0054,Cliente demo 054,Solicitud comercial,Email,Resuelto,Alta,0
+CAS-0055,Cliente demo 055,Consulta de póliza,Web,Resuelto,Baja,0
+CAS-0056,Cliente demo 056,Consulta de póliza,Email,En gestión,Baja,1
+CAS-0057,Cliente demo 057,Incidencia de facturación,Email,Resuelto,Alta,0
+CAS-0058,Cliente demo 058,Renovación,Web,En gestión,Media,8
+CAS-0059,Cliente demo 059,Renovación,Email,Resuelto,Baja,0
+CAS-0060,Cliente demo 060,Solicitud comercial,Email,Nuevo,Alta,1
+CAS-0061,Cliente demo 061,Renovación,Web,En gestión,Media,10
+CAS-0062,Cliente demo 062,Incidencia de facturación,Email,Resuelto,Alta,0
+CAS-0063,Cliente demo 063,Cambio de datos,Email,En gestión,Media,8
+CAS-0064,Cliente demo 064,Cambio de datos,Web,En gestión,Baja,9
+CAS-0065,Cliente demo 065,Solicitud comercial,Teléfono,En gestión,Baja,11
+CAS-0066,Cliente demo 066,Solicitud comercial,Web,Resuelto,Baja,0
+CAS-0067,Cliente demo 067,Solicitud comercial,Email,Pendiente,Baja,9
+CAS-0068,Cliente demo 068,Renovación,Teléfono,En gestión,Alta,10
+CAS-0069,Cliente demo 069,Solicitud comercial,Teléfono,Resuelto,Media,0
+CAS-0070,Cliente demo 070,Cambio de datos,Email,En gestión,Alta,10
+CAS-0071,Cliente demo 071,Solicitud comercial,Teléfono,En gestión,Baja,2
+CAS-0072,Cliente demo 072,Consulta de póliza,Email,Pendiente,Media,12
+CAS-0073,Cliente demo 073,Incidencia de facturación,Web,Pendiente,Alta,9
+CAS-0074,Cliente demo 074,Consulta de póliza,Email,En gestión,Media,9
+CAS-0075,Cliente demo 075,Solicitud comercial,Teléfono,Nuevo,Baja,8
+CAS-0076,Cliente demo 076,Solicitud comercial,Teléfono,Pendiente,Media,9
+CAS-0077,Cliente demo 077,Renovación,Web,Pendiente,Alta,6
+CAS-0078,Cliente demo 078,Consulta de póliza,Teléfono,En gestión,Baja,8
+CAS-0079,Cliente demo 079,Consulta de póliza,Email,En gestión,Media,2
+CAS-0080,Cliente demo 080,Consulta de póliza,Email,En gestión,Baja,2

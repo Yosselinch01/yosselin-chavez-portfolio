@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM · Retención de clientes</title>
+<style>
+:root{--navy:#172b4d;--blue:#4169e1;--teal:#14a89a;--bg:#f4f7fb;--muted:#66758b;--line:#e1e8f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font:15px/1.5 Inter,Arial,sans-serif}
+header{background:#fff;padding:22px max(5vw,20px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+main{max-width:1120px;margin:30px auto;padding:0 20px}.eyebrow{color:var(--blue);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+h1{font-size:clamp(28px,4vw,40px);margin:5px 0}.sub{color:var(--muted);max-width:780px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 22px #1a31500a}
+.kpi span{color:var(--muted);font-size:13px}.kpi strong{display:block;font-size:30px;margin-top:8px}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+h2{font-size:18px;margin:0 0 14px}.barrow{display:grid;grid-template-columns:150px 1fr 55px;gap:10px;align-items:center;margin:15px 0;font-size:13px}
+.track{height:12px;border-radius:20px;background:#edf1f7;overflow:hidden}.fill{height:100%;background:linear-gradient(90deg,#4169e1,#14a89a);border-radius:20px}
+ul{padding-left:18px;color:var(--muted)}li{margin:9px 0}.pill{display:inline-block;background:#eaf0ff;color:#3154b9;border-radius:99px;padding:5px 10px;font-size:12px;font-weight:700}
+footer{color:var(--muted);font-size:12px;margin:22px 0 45px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.barrow{grid-template-columns:115px 1fr 45px}}
+</style></head><body>
+<header><b>YCR · DATA & BUSINESS INTELLIGENCE</b><span class="pill">CASO DEMOSTRATIVO · DATOS SINTÉTICOS</span></header>
+<main><div class="eyebrow">Customer analytics · CRM</div><h1>Retención y experiencia de cliente</h1>
+<p class="sub">Análisis de una cartera ficticia de 500 clientes para identificar señales de abandono, comparar segmentos y priorizar acciones de fidelización. El objetivo es convertir datos operativos en decisiones accionables.</p>
+<div class="grid">
+<div class="card kpi"><span>Clientes analizados</span><strong>500</strong></div>
+<div class="card kpi"><span>Tasa de baja simulada</span><strong>9.4%</strong></div>
+<div class="card kpi"><span>Valor mensual medio</span><strong>135 €</strong></div>
+<div class="card kpi"><span>Clientes en riesgo alto</span><strong>26</strong></div>
+</div>
+<div class="layout"><div class="card"><h2>Tasa de baja por segmento</h2>
+<div class="barrow"><span>Particular</span><div class="track"><div class="fill" style="width:8.7%"></div></div><b>8.7%</b></div><div class="barrow"><span>Autónomo</span><div class="track"><div class="fill" style="width:10.3%"></div></div><b>10.3%</b></div><div class="barrow"><span>Pequeña empresa</span><div class="track"><div class="fill" style="width:10.2%"></div></div><b>10.2%</b></div>
+<p class="sub">La segmentación permite adaptar las campañas y priorizar recursos según el comportamiento observado.</p></div>
+<div class="card"><h2>Lectura de negocio</h2><ul><li>Detectar clientes con satisfacción baja y riesgo elevado antes de que soliciten la baja.</li><li>Priorizar contactos por valor mensual y canal preferido.</li><li>Analizar motivos de abandono para diseñar acciones correctivas.</li><li>Medir el resultado de las campañas comparando cohortes antes y después.</li></ul></div></div>
+<div class="card" style="margin-top:14px"><h2>Metodología y stack</h2><p><span class="pill">Python</span> <span class="pill">Pandas</span> <span class="pill">SQL</span> <span class="pill">Excel / CSV</span> <span class="pill">KPIs CRM</span></p><p class="sub">Preparación de datos · segmentación · análisis descriptivo · priorización de cartera · recomendaciones de retención.</p><p><a href="clientes_demo.csv">Descargar dataset CSV</a> · <a href="analisis_crm.py">Ver análisis Python</a> · <a href="consultas_sql.sql">Ver consultas SQL</a></p></div>
+<footer>Proyecto de portfolio creado para demostrar metodología analítica. Todos los registros, métricas y resultados son ficticios y no representan clientes ni resultados de una empresa real.</footer></main></body></html>

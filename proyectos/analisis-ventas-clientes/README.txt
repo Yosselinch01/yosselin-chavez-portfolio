@@ -1,0 +1,1 @@
+Análisis ventas y clientes: abrir index.html. Datos sintéticos, CSV y consultas SQL.

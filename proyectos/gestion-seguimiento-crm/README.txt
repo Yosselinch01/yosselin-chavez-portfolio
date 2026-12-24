@@ -1,0 +1,1 @@
+Gestión CRM: mini aplicación web con filtros de búsqueda/estado/prioridad, KPIs y CSV sintético. Abrir index.html.
