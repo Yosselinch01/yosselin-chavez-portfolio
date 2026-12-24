@@ -1,0 +1,124 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yosselin Chávez Rodríguez | Portfolio · Rediseño</title><style>:root{--ink:#20364a;--teal:#1d7880;--muted:#60717d;--line:#dce5e9}*{box-sizing:border-box}body{margin:0;background:#f6f8f9;color:var(--ink);font:16px/1.6 Arial,sans-serif}header{background:#fff;border-bottom:1px solid var(--line);padding:16px 6%}nav{max-width:1050px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}a{color:var(--teal)}main{max-width:1050px;margin:auto;padding:38px 24px}.hero{background:linear-gradient(120deg,#20364a,#28596a);color:white;padding:48px;border-radius:20px}.hero h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:8px 0}.kicker{color:#a9d8d9;font-size:12px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase}.pills{display:flex;gap:8px;flex-wrap:wrap}.pills span{border:1px solid #91b4bd;border-radius:99px;padding:5px 11px;font-size:13px}section{margin-top:38px}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card,.about{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.tag{color:var(--teal);font-size:12px;font-weight:bold;text-transform:uppercase}.note{font-size:13px;color:var(--muted)}@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:30px 22px}iframe{height:460px!important}}.preview-shell{margin:16px 0 12px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#eef3f5}.preview-label{padding:9px 13px;background:#edf3f4;color:var(--teal);font-size:11px;font-weight:bold;letter-spacing:.08em}.project-preview{display:block;width:100%;height:330px;border:0;background:#fff}.card{min-width:0}.card:has(.project-preview){display:flex;flex-direction:column}.card:has(.project-preview) .preview-shell{margin-top:auto}@media(max-width:650px){.project-preview{height:300px}}
+/* ===== REDISEÑO VISUAL 02 · EDITORIAL TECH ===== */
+:root{
+ --ink:#17213d;--teal:#087f8c;--muted:#69748c;--line:#e4e7f0;
+ --paper:#f5f4fa;--white:#fff;--navy:#171b3b;--navy2:#292d59;
+ --mint:#8ff0dc;--coral:#ff765f;--violet:#7562f6;--lilac:#eeeaff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{
+ margin:0;color:var(--ink);
+ background:linear-gradient(180deg,#f6f5fb 0%,#f2f7fa 48%,#f7f5f2 100%);
+ font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:16px;line-height:1.72;
+}
+header{
+ position:sticky;top:0;z-index:50;padding:0 5%;
+ background:rgba(20,25,55,.97);color:#fff;border:0;
+ box-shadow:0 10px 35px rgba(24,28,66,.16);backdrop-filter:blur(14px)
+}
+nav{max-width:1220px;min-height:76px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+nav>b{font-size:15px;letter-spacing:.16em;color:#fff}
+nav a{display:inline-block;margin-left:25px;color:#dfe3ff!important;font-size:13px;font-weight:700;text-decoration:none;transition:.2s}
+nav a:hover{color:#9ff4e3!important}
+a{color:#6552e8;font-weight:750;text-decoration:none}
+a:hover{color:#087f8c;text-decoration:none}
+main{max-width:1220px;margin:auto;padding:48px 26px 90px}
+.hero{
+ position:relative;isolation:isolate;overflow:hidden;
+ min-height:390px;padding:clamp(38px,6vw,78px);
+ border-radius:30px;color:#fff;
+ background:linear-gradient(112deg,#171b3b 0%,#282d61 52%,#5147a9 100%);
+ box-shadow:0 28px 65px rgba(39,37,96,.23);
+ border:1px solid rgba(255,255,255,.15)
+}
+.hero:before{
+ content:"";position:absolute;z-index:-1;width:520px;height:520px;right:-110px;top:-210px;
+ border:1px solid rgba(143,240,220,.3);border-radius:50%;
+ box-shadow:0 0 0 35px rgba(143,240,220,.055),0 0 0 75px rgba(143,240,220,.04),0 0 0 120px rgba(143,240,220,.025)
+}
+.hero:after{
+ content:"";position:absolute;z-index:-1;width:190px;height:190px;right:13%;bottom:-120px;
+ background:linear-gradient(135deg,#8ff0dc,#7562f6);filter:blur(2px);opacity:.8;border-radius:48px;transform:rotate(35deg)
+}
+.hero>*{max-width:790px;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:#9ff4e3;font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.kicker:before{content:"";width:28px;height:2px;background:#ff806d}
+.hero h1{max-width:800px;margin:20px 0 18px;font-size:clamp(42px,7vw,76px);line-height:.99;letter-spacing:-.06em;font-weight:800;color:#fff}
+.hero p{max-width:700px;color:#e5e8ff;font-size:17px;line-height:1.7}
+.hero p b{color:#fff;font-size:18px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}
+.pills span{padding:7px 13px;border-radius:8px;background:rgba(255,255,255,.09);border:1px solid rgba(193,201,255,.32);color:#f3f4ff;font-size:11px;font-weight:750;letter-spacing:.04em}
+section{margin-top:76px}
+section h2{display:flex;align-items:center;gap:14px;margin:0 0 12px;color:#191d42;font-size:clamp(28px,3.8vw,39px);line-height:1.1;letter-spacing:-.045em}
+section h2:before{content:"";width:9px;height:34px;border-radius:10px;background:linear-gradient(180deg,#7562f6,#54d8c1)}
+section>p.note{margin:0 0 27px;color:#707b91;font-size:15px}
+.about{
+ padding:30px 34px;border:1px solid #e6e3f3;border-radius:20px;
+ background:linear-gradient(120deg,#fff 0%,#f1efff 100%);
+ box-shadow:0 12px 35px rgba(41,40,89,.06);font-size:16px;color:#35415c
+}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px;align-items:stretch}
+.card{
+ position:relative;overflow:hidden;min-width:0;padding:25px 26px 27px;
+ background:#fff;border:1px solid #e5e6f0;border-radius:22px;
+ box-shadow:0 12px 32px rgba(31,35,79,.065);
+ transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;
+}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,#7562f6,#59d8c4,#ff806d);opacity:.8}
+.card:hover{transform:translateY(-7px);box-shadow:0 24px 48px rgba(31,35,79,.14);border-color:#c9c4fa}
+.card h3{margin:12px 0 13px;color:#1b2045;font-size:22px;line-height:1.25;letter-spacing:-.035em}
+.card p{color:#59647c;line-height:1.65}
+.card b{color:#252b51}
+.tag{display:inline-block;color:#6352db;font-size:10px;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
+.note{color:#7b8498;font-size:12px}
+.preview-shell{margin:18px 0 15px;border:1px solid #e1e3ef;border-radius:16px;overflow:hidden;background:#f0eff8;box-shadow:0 7px 18px rgba(31,35,79,.07)}
+.preview-label{padding:11px 15px;background:#eeecff;color:#5e4bd4;font-size:10px;font-weight:850;letter-spacing:.14em}
+.project-preview{display:block;width:100%;height:360px;background:#fff;border:0}
+.card:has(.project-preview){display:flex;flex-direction:column}
+.card:has(.project-preview)>p:last-child{margin-top:auto}
+.card[style*="grid-column:1/-1"]{background:linear-gradient(135deg,#fff 0%,#f4f2ff 70%,#eefbf8 100%)}
+.card[style*="grid-column:1/-1"] h3{font-size:clamp(24px,3vw,30px)}
+.card[style*="grid-column:1/-1"]>div[style*="border"]{border:1px solid #dcd9f1!important;border-radius:18px!important;overflow:hidden;box-shadow:0 15px 34px rgba(30,34,80,.11)}
+.card a{display:inline-flex;align-items:center;gap:7px;margin-top:5px;padding:9px 14px;border-radius:9px;background:#f0eeff;color:#5948d1;font-size:13px;font-weight:800}
+.card a:hover{background:#e2defe;color:#34279d}
+#contacto .about{background:linear-gradient(115deg,#171b3b,#393b79);border:0;color:#fff;box-shadow:0 18px 38px rgba(31,35,79,.18)}
+#contacto .about a{color:#9ff4e3}
+footer{padding:28px 0;color:#7a8499;font-size:13px}
+@media(max-width:760px){
+ header{padding:0 18px}nav{min-height:68px;align-items:center}nav a{margin:0 0 0 12px;font-size:12px}
+ main{padding:25px 16px 55px}.hero{min-height:0;padding:36px 25px;border-radius:22px}
+ .hero h1{font-size:clamp(39px,12vw,58px)}.hero p{font-size:15px}
+ section{margin-top:52px}.grid{grid-template-columns:1fr;gap:18px}
+ .card{padding:21px}.project-preview{height:310px}
+ .about{padding:23px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+
+</style></head><body><header><nav><b>YCR · PORTFOLIO</b><div><a href="#sobre-mi">Sobre mí</a>　<a href="#proyectos">Proyectos</a>　<a href="#contacto">Contacto</a></div></nav></header><main><div class="hero"><div class="kicker">Portfolio profesional</div><h1>Yosselin Chávez Rodríguez</h1><p><b>Customer Service · CRM · Salesforce · SAP · Back Office</b></p><p>Experiencia en atención y fidelización de clientes, gestión de operaciones y seguimiento de pedidos en entornos B2B y B2C.</p><div class="pills"><span>Customer Operations</span><span>Salesforce</span><span>SAP</span><span>CRM</span><span>Business Intelligence</span></div></div><section id="sobre-mi"><h2>Sobre mí</h2><div class="about">Profesional orientada a la experiencia del cliente, con experiencia en fidelización, gestión de cartera, atención postventa, resolución de incidencias y procesos de back office. Experiencia con CRM corporativos, Salesforce y SAP en tareas de seguimiento de clientes, pedidos y operaciones.<p class="note">Formación complementaria en Big Data y Business Intelligence, además de estudios de ASIR en curso.</p></div></section><section id="proyectos"><h2>Proyectos</h2><p class="note">Proyectos propios, académicos y casos demostrativos. Cada ficha indica su naturaleza y las herramientas utilizadas.</p><div class="grid">
+<div class="card" style="grid-column:1/-1">
+<div class="tag">Proyecto propio · Sistema de gestión</div>
+<h3>Surtimat POS — Caja registradora y control de stock</h3>
+<p>Aplicación de escritorio con interfaz web para apoyar la operativa de un pequeño negocio: búsqueda de productos, carrito de compra, cálculo de totales y gestión de ventas e inventario desde una misma herramienta.</p>
+<p><b>Tecnologías:</b> Python, HTML, CSS, JavaScript, Eel y Pandas.</p>
+<p class="note">La vista inferior conserva el diseño original del sistema. Es una demostración visual con datos de ejemplo; no está conectada a inventario, caja ni datos reales.</p>
+<div style="border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff">
+<iframe src="proyectos/surtimat-pos/index.html" title="Vista previa del diseño de Surtimat POS" loading="lazy" style="display:block;width:100%;height:560px;border:0" sandbox></iframe>
+</div>
+<p style="margin-bottom:0"><a href="proyectos/surtimat-pos/index.html" target="_blank" rel="noopener">Abrir diseño del sistema en una pestaña nueva ↗</a></p>
+</div>
+<div class="card"><div class="tag">Proyecto de portfolio · Caso demostrativo</div><h3>CRM Analytics — Retención y experiencia de cliente</h3><p>Segmentación de una cartera ficticia de 500 clientes, análisis de señales de abandono y priorización de acciones de fidelización.</p><p><b>Tecnologías:</b> Python, Pandas, SQL y CSV.</p><div class="preview-shell"><div class="preview-label">VISTA PREVIA DEL PROYECTO</div><iframe class="project-preview" src="proyectos/crm-retencion-clientes/index.html" title="Previsualización: CRM Analytics — Retención y experiencia de cliente" loading="lazy" sandbox="allow-scripts"></iframe></div><p><a href="proyectos/crm-retencion-clientes/index.html">Abrir dashboard interactivo ↗</a></p><p class="note">Datos sintéticos creados para demostrar metodología analítica; no son clientes reales.</p></div><div class="card"><div class="tag">Proyecto de portfolio · Caso demostrativo</div><h3>Dashboard de ventas y rentabilidad</h3><p>Cuadro de mando comercial para analizar ingresos, costes, margen bruto y rendimiento por categoría y canal.</p><p><b>Tecnologías:</b> SQL, Python, Pandas y visualización de KPIs.</p><div class="preview-shell"><div class="preview-label">VISTA PREVIA DEL PROYECTO</div><iframe class="project-preview" src="proyectos/dashboard-ventas-rentabilidad/index.html" title="Previsualización: Dashboard de ventas y rentabilidad" loading="lazy" sandbox="allow-scripts"></iframe></div><p><a href="proyectos/dashboard-ventas-rentabilidad/index.html">Abrir dashboard ↗</a></p><p class="note">Dataset ficticio de 600 pedidos, generado para el proyecto.</p></div><div class="card" style="grid-column:1/-1">
+<div class="tag">Proyecto académico · Trabajo final de curso</div>
+<h3>Análisis financiero y predicción de ventas — Proyecto Surtimat</h3>
+<p>Proyecto final en el que integré los conocimientos adquiridos en análisis de datos y Business Intelligence para estudiar la evolución comercial de Surtimat entre 2016 y 2024 y elaborar proyecciones para 2026. El trabajo combina consolidación de datos históricos, análisis de ventas e inventario, evaluación de comisiones por métodos de pago y estimación de la evolución de la tasa de cambio.</p>
+<p><b>Qué desarrollé:</b> migración y estructuración de datos desde Excel a SQLite; consultas SQL para extraer y comparar facturación histórica; cálculo de crecimiento (CAGR); modelo de proyección en Python y visualizaciones para comunicar indicadores y conclusiones estratégicas.</p>
+<p><b>Tecnologías:</b> SQL, SQLite, Python, Pandas, Matplotlib, Excel y Power BI.</p>
+<div class="pills" style="margin:14px 0"><span>Análisis financiero</span><span>Preparación de datos</span><span>KPIs</span><span>Predicción</span><span>Visualización</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0">
+<img src="proyectos/analisis-financiero-surtimat/grafico-crecimiento.webp" alt="Ilustración de crecimiento financiero" style="width:100%;height:160px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px">
+<img src="proyectos/analisis-financiero-surtimat/grafico-prediccion.webp" alt="Gráfico del análisis y predicción de Surtimat" style="width:100%;height:160px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px">
+</div>
+<p class="note">Trabajo académico presentado como proyecto final de curso. Las cifras y proyecciones se muestran como parte del ejercicio de análisis y no deben interpretarse como resultados financieros auditados ni como predicciones garantizadas.</p>
+<p><a href="proyectos/analisis-financiero-surtimat/informe-predictivo-surtimat.pdf" target="_blank" rel="noopener">Ver informe del proyecto (PDF) ↗</a> · <a href="proyectos/analisis-financiero-surtimat/analisis-comparativo-2016-2024.pdf" target="_blank" rel="noopener">Ver análisis comparativo (PDF) ↗</a></p>
+<p><a href="proyectos/analisis-financiero-surtimat/presentacion-proyecto-surtimat.pptx">Descargar presentación (PPTX)</a> · <a href="proyectos/analisis-financiero-surtimat/modelo-predictivo-python.py">Consultar código Python</a></p>
+</div><div class="card"><div class="tag">PROYECTO DEMOSTRATIVO · COMPLETADO</div><h3>Gestión y seguimiento de clientes en CRM</h3><p>Mini aplicación para registrar y clasificar solicitudes, buscar clientes, filtrar casos por prioridad y estado y controlar el seguimiento operativo.</p><p><b>Tecnologías:</b> HTML, CSS, JavaScript, SQL y CSV.</p><div class="preview-shell"><div class="preview-label">VISTA PREVIA DEL PROYECTO</div><iframe class="project-preview" src="proyectos/gestion-seguimiento-crm/index.html" title="Previsualización: Gestión y seguimiento de clientes en CRM" loading="lazy" sandbox="allow-scripts"></iframe></div><p><a href="proyectos/gestion-seguimiento-crm/index.html">Abrir aplicación CRM ↗</a></p><p class="note">Caso de portfolio con registros ficticios.</p></div><div class="card"><div class="tag">PROYECTO DEMOSTRATIVO · COMPLETADO</div><h3>Dashboard de atención al cliente</h3><p>Cuadro de mando de consultas recibidas y resueltas, tiempos medios de respuesta y satisfacción mensual.</p><p><b>Tecnologías:</b> Python, análisis de datos, KPIs y visualización web.</p><div class="preview-shell"><div class="preview-label">VISTA PREVIA DEL PROYECTO</div><iframe class="project-preview" src="proyectos/dashboard-atencion-cliente/index.html" title="Previsualización: Dashboard de atención al cliente" loading="lazy" sandbox="allow-scripts"></iframe></div><p><a href="proyectos/dashboard-atencion-cliente/index.html">Abrir dashboard ↗</a></p><p class="note">Caso de portfolio con métricas ficticias.</p></div><div class="card"><div class="tag">PROYECTO DEMOSTRATIVO · COMPLETADO</div><h3>Análisis de ventas y clientes</h3><p>Estudio de transacciones, clientes únicos, ticket medio y rendimiento por canal para detectar patrones y oportunidades comerciales.</p><p><b>Tecnologías:</b> SQL, Python, Pandas y Power BI.</p><div class="preview-shell"><div class="preview-label">VISTA PREVIA DEL PROYECTO</div><iframe class="project-preview" src="proyectos/analisis-ventas-clientes/index.html" title="Previsualización: Análisis de ventas y clientes" loading="lazy" sandbox="allow-scripts"></iframe></div><p><a href="proyectos/analisis-ventas-clientes/index.html">Abrir análisis ↗</a></p><p class="note">Caso de portfolio con 450 transacciones sintéticas.</p></div></div></section><section><h2>Herramientas y conocimientos</h2><div class="about"><b>CRM y operaciones:</b> Salesforce, SAP y CRM corporativos.<br><b>Datos y visualización:</b> SQL, Python, Pandas, Power BI y Matplotlib.<br><b>Desarrollo y datos:</b> HTML, CSS, JavaScript, SQLite, Excel y JSON.<br><b>Áreas:</b> atención al cliente, fidelización, retención, incidencias, pedidos B2B y back office.</div></section><section id="contacto"><h2>Contacto</h2><div class="about">Parla, Madrid<br><a href="mailto:yosselinchrod@gmail.com">yosselinchrod@gmail.com</a> · 654 043 787<p class="note">Antes de publicar, decide si quieres mostrar el teléfono públicamente.</p></div></section></main></body></html>

@@ -1,0 +1,11 @@
+PORTFOLIO YOSSELIN CHÁVEZ RODRÍGUEZ — REDISEÑO VISUAL
+
+Esta versión sí incorpora una dirección visual nueva: estilo editorial tecnológico, fondo lavanda muy claro, portada índigo/violeta con detalles aqua y coral, títulos de mayor presencia, tarjetas con acento de color, sombras, bordes y botones propios.
+
+Para verlo:
+1. Extrae todo el ZIP.
+2. Mantén todas las carpetas y subcarpetas.
+3. Abre index.html en el navegador.
+4. Si tenías abierta la versión anterior, cierra esa pestaña y abre esta nueva; puedes hacer Ctrl+F5 para evitar caché.
+
+Se conservan los proyectos, las previsualizaciones y el diseño del sistema Surtimat POS.
